@@ -1,0 +1,8 @@
+{
+  "name": "Study Player Pro",
+  "description": "YouTube study lecture player with one-click question frame collection, Hindi notes, IndexedDB persistence, and A4 Devanagari PDF generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
